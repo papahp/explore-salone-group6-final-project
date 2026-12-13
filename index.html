@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explore Salone</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header">
+  <a class="brand" href="index.html"><img src="images/logo.jpg" alt="Explore Salone logo"><span>Explore<br>Salone</span></a>
+  <nav class="nav" id="nav">
+    <a class="active" href="index.html">Home</a><a href="about.html">About Us</a><a href="destinations.html">Destinations</a><a href="services.html">Services</a><a href="contact.html">Contact</a>
+  </nav>
+  <a class="btn btn-enquire" href="contact.html">Enquire Now</a>
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Discover the Beauty<br>of Sierra Leone</h1>
+    <p>Explore pristine golden beaches, lush rainforest sanctuaries, and rich cultural heritage across Sierra Leone's hidden gems.</p>
+    <a class="btn btn-search" href="destinations.html">Search Destinations</a>
+  </div>
+</section>
+
+<main>
+  <section class="featured">
+    <h2 class="title">Featured Destinations</h2>
+    <div class="cards">
+      <a class="card" href="destination.html?id=river-number-two"><img src="images/river.jpg" alt="River Number Two Beach"><h3>River Number Two Beach</h3><p>Famous for its white sandbars where the river meets the Atlantic Ocean.</p></a>
+      <a class="card" href="destination.html?id=tokeh"><img src="images/tokeh.jpg" alt="Tokeh Beach"><h3>Tokeh Beach</h3><p>Serene palm-fringed shoreline with crystal-clear turquoise waters.</p></a>
+      <a class="card" href="destination.html?id=tacugama"><img src="images/tacugama.jpg" alt="Tacugama Chimpanzee Sanctuary"><h3>Tacugama Chimpanzee Sanctuary</h3><p>Rainforest wildlife reserve dedicated to rescuing and rehabilitating chimps.</p></a>
+      <a class="card" href="destination.html?id=bunce-island"><img src="images/bunce.jpg" alt="Bunce Island"><h3>Bunce Island</h3><p>Historic fortress island in the Sierra Leone River estuary with deep heritage.</p></a>
+    </div>
+  </section>
+
+  <section class="activities">
+    <h2 class="title">Popular Activities</h2>
+    <div class="cards acts">
+      <a class="card" href="destinations.html?category=beaches"><img src="images/beaches.jpg" alt="Beaches"><h3>Beaches</h3></a>
+      <a class="card" href="destinations.html?category=wildlife"><img src="images/wildlife.jpg" alt="Wildlife"><h3>Wildlife</h3></a>
+      <a class="card" href="destinations.html?category=hiking"><img src="images/hiking.jpg" alt="Hiking"><h3>Hiking</h3></a>
+      <a class="card" href="destinations.html?category=history"><img src="images/history.jpg" alt="History"><h3>History</h3></a>
+    </div>
+  </section>
+
+  <section class="why">
+    <h2>Why Visit Sierra Leone?</h2>
+    <div class="why-grid">
+      <div><img src="images/icon-beach.jpg" alt=""><h3>Breathtaking Beaches</h3><p>Unspoiled stretches of golden sand and warm Atlantic waves along the Freetown Peninsula.</p></div>
+      <div><img src="images/icon-mask.jpg" alt=""><h3>Rich Cultural Heritage</h3><p>Vibrant traditions, historic landmarks, music, and centuries-old stories.</p></div>
+      <div><img src="images/icon-nature.jpg" alt=""><h3>Untouched Nature</h3><p>Lush national parks, rare wildlife sanctuaries, and scenic mountain trails.</p></div>
+      <div><img src="images/icon-host.jpg" alt=""><h3>Warm Hospitality</h3><p>Experience genuine friendliness and welcoming communities wherever you travel.</p></div>
+    </div>
+  </section>
+
+  <section class="speak">
+    <div class="speak-inner">
+      <div class="speak-copy">
+        <span class="bubble" aria-hidden="true">💬</span>
+        <h2>Speak Like a Local in Salone</h2>
+        <p class="long">Click any everyday krio greeting to see its meaning and pronunciation</p>
+        <p class="short">Click any everyday krio greeting to see its meaning and pronunciation.</p>
+      </div>
+      <div class="chips">
+        <button class="chip on" data-t="Kusheh! - Hello/Welcome" data-d="(Used warmly when greeting locals across Freetown)">Kusheh!</button>
+        <button class="chip" data-t="Ow di bodi? - How are you?" data-d="(A friendly check-in, literally &quot;how is the body?&quot;)">Ow di bodi?</button>
+        <button class="chip" data-t="Tenki ya - Thank you" data-d="(Used to show appreciation)">Tenki ya</button>
+        <button class="chip" data-t="A de go - I'm leaving" data-d="(Said when heading off, like a casual goodbye)">A de go</button>
+      </div>
+      <div class="result" id="result" aria-live="polite"><strong id="rt">Kusheh! - Hello/Welcome</strong><small id="rd">(Used warmly when greeting locals across Freetown)</small></div>
+      <a class="arrow" href="destinations.html" aria-label="Explore destinations">›</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="foot-grid">
+    <div><h4>Quick Links</h4><a href="index.html">Home</a><a href="about.html">About Us</a><a class="m-hide" href="services.html">Services</a><a href="contact.html">Contact</a><a class="d-hide" href="destinations.html">Activities</a></div>
+    <div><h4>Popular Destinations</h4><a href="destination.html?id=river-number-two">River Number Two</a><a href="destination.html?id=tokeh">Tokeh Beach</a><a href="destination.html?id=tacugama">Tacugama <span class="d-hide">Chimpanzee </span>Sanctuary</a><a href="destination.html?id=bunce-island">Bunce Island</a></div>
+    <div class="follow"><h4>Follow Us</h4><div class="social"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Twitter">&#120143;</a><a href="#" aria-label="Instagram">◎</a><a href="#" aria-label="YouTube">▶</a></div></div>
+    <div class="contact m-hide"><h4>Contact Info</h4><a href="#">Freetown, Sierra Leone</a><a href="tel:+23234666626">+232 34666626</a><a href="mailto:ibit@exploresalone.com">ibit@exploresalone.com</a></div>
+  </div>
+  <p class="copy">Copyright © 2026 Powered by Explore Salone</p>
+  <button class="totop" id="totop" aria-label="Back to top">⌃</button>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
