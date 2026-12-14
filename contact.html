@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Explore Salone</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header">
+  <a class="brand" href="index.html"><img src="images/logo.jpg" alt="Explore Salone logo"><span>Explore<br>Salone</span></a>
+  <nav class="nav" id="nav">
+    <a href="index.html">Home</a><a href="about.html">About Us</a><a href="destinations.html">Destinations</a><a href="services.html">Services</a><a class="active" href="contact.html">Contact</a>
+  </nav>
+  <a class="btn btn-enquire" href="contact.html">Enquire Now</a>
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</header>
+
+<section class="c-hero"><h1>GET IN TOUCH</h1><p>Explore Salone - Your Journey Starts Here.</p></section>
+<main class="contact">
+  <section class="cinfo">
+    <a class="icard" href="https://www.google.com/maps/search/?api=1&query=Freetown%2C+Sierra+Leone" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg></span><div><h3>Location</h3><p>Freetown, Sierra Leone</p></div><b class="chev">&rsaquo;</b></a>
+    <a class="icard" href="tel:+23234666626"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><div><h3>Call Us</h3><p>+232-34-666-626</p></div><b class="chev">&rsaquo;</b></a>
+    <a class="icard" href="mailto:ibit@exploresalone.com"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><div><h3>Email Us</h3><p>ibit@exploresalone.com</p></div><b class="chev">&rsaquo;</b></a>
+  </section>
+  <section class="crow">
+    <form class="cform" id="cform" novalidate>
+      <h2>SEND US A MESSAGE</h2>
+      <label for="cName">Your Name</label><input id="cName" type="text" placeholder="Your Name" required autocomplete="name">
+      <label for="cEmail">Email Address</label><input id="cEmail" type="email" placeholder="Email Address" required autocomplete="email">
+      <label for="cSubject">Subject</label><select id="cSubject" required><option value="">Subject</option><option>General Enquiry</option><option>Destinations</option><option>Where to Stay</option><option>Where to Eat</option><option>Trip Planning</option><option>Partnership</option></select>
+      <label for="cMsg">Your Message</label><textarea id="cMsg" placeholder="Your Message" required></textarea>
+      <button type="submit" class="send">Send</button>
+      <p class="fmsg" id="fmsg" role="status"></p>
+    </form>
+    <div class="cmap"><iframe title="Map showing Lumley Beach Road, Freetown" src="https://maps.google.com/maps?q=Lumley+Beach+Road,+Freetown,+Sierra+Leone&z=14&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      <a class="findus" href="https://www.google.com/maps/search/?api=1&query=Lumley+Beach+Road%2C+Freetown%2C+Sierra+Leone" target="_blank" rel="noopener"><i></i>Find Us</a></div>
+  </section>
+</main>
+<section class="est"><div class="est-in">
+  <div class="est-copy"><span class="clock" aria-hidden="true">&#9201;</span><h2>Estimate Your Salone Trip in Seconds</h2><p>Select your group size and duration for an instant client-side budget preview.</p></div>
+  <div class="est-panel">
+    <div class="sel-row"><div class="sel"><select id="eGuests" aria-label="Guests"></select></div><div class="sel"><select id="eDays" aria-label="Days"></select></div></div>
+    <div class="eres" id="eres"></div>
+    <button type="button" class="calc" id="calc">Calculate &amp; Save</button>
+  </div>
+</div></section>
+<footer class="footer">
+  <div class="foot-grid">
+    <div><h4>Quick Links</h4><a href="index.html">Home</a><a href="about.html">About Us</a><a class="m-hide" href="services.html">Services</a><a href="contact.html">Contact</a><a class="d-hide" href="destinations.html">Activities</a></div>
+    <div><h4>Popular Destinations</h4><a href="destination.html?id=river-number-two">River Number Two</a><a href="destination.html?id=tokeh">Tokeh Beach</a><a href="destination.html?id=tacugama">Tacugama <span class="d-hide">Chimpanzee </span>Sanctuary</a><a href="destination.html?id=bunce-island">Bunce Island</a></div>
+    <div class="follow"><h4>Follow Us</h4><div class="social"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Twitter">&#120143;</a><a href="#" aria-label="Instagram">◎</a><a href="#" aria-label="YouTube">▶</a></div></div>
+    <div class="contact m-hide"><h4>Contact Info</h4><a href="#">Freetown, Sierra Leone</a><a href="tel:+23234666626">+232 34666626</a><a href="mailto:ibit@exploresalone.com">ibit@exploresalone.com</a></div>
+  </div>
+  <p class="copy">Copyright © 2026 Powered by Explore Salone</p>
+  <button class="totop" id="totop" aria-label="Back to top">⌃</button>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
